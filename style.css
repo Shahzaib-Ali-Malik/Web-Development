@@ -1,0 +1,232 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,html{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right,
+    white 0%,
+    white 50%,
+     rgb(186, 60, 48) 50%,
+     rgb(186,60,48) 100%);
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 30px;
+}
+
+nav .search input{
+    padding: 5px 20px;
+    border-radius: 15px;
+    border: 1px solid black;
+}
+
+nav .nav-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    color: white;
+    font-size: small;
+    margin-left: 200px;
+}
+
+nav h2{
+    margin-right: 15px;
+}
+
+
+
+
+main{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    margin-right: 20px;
+}
+
+main #horitanzal-text{
+    position: relative;
+    top: 290px;
+    left: -50px;
+    font-size: 50px;
+    font-weight: 400;
+    transform: rotate(-90deg);
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+
+}
+
+main .details{
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px ;
+    position: relative;
+    left: -80px;
+    top: 25px;
+}
+
+main .details .part1{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 10px;
+}
+
+main .details .part1 #wrap-div{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+main .details .part1 #wrap-div .dot{
+    background: orangered;
+    height: 5px;
+    width: 5px;
+    border-radius: 50%;
+    margin-top: 5px;
+}
+
+main .details .part1 p{
+    margin-left: 15px;
+    font-size: 13px;
+}
+
+main .details .line-horizantal{
+    height: 1px;
+    width: 100px;
+    background: rgba(0, 0, 0, 0.306);
+    margin-left: 22px;
+}
+
+main #main{
+    height: 500px;
+    width: 250px;
+    position: relative;
+    top: 40px;
+}
+
+main .last-sec{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 50px 50px 0 80px;
+}
+
+main #second-text{
+    color: white;
+    font-size: 50px;
+    font-weight: 400;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+main .last-sec-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+main .last-sec-1 .imge-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main .last-sec-1 .verticle-line{
+    height: 100px;
+    width: 1px;
+    background-color: white;
+}
+
+main .last-sec-1 .details-2{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+main .last-sec-1 .icons-details{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+   
+}
+
+main .last-sec-1 .imge-content img{
+    height: 100px;
+    width: fit-content;
+   
+}
+
+main .last-sec #pricing{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: start;
+    gap: 10px;
+}
+
+main .last-sec #pricing h2{
+    color: rgb(245, 213, 169);
+    font-size: 28px;
+}
+
+main .last-sec #pricing .wrapping{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+main .last-sec #pricing .wrapping p{
+    font-size: 14px;
+    color: rgba(250, 235, 215, 0.648);
+}
+
+
+
+.toggle{
+    width: 40px;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.406);
+    border-radius: 50px;
+    
+    display: flex;
+    align-items: center;
+
+    padding-left: 5px;
+}
+
+.circle{
+    width: 15px;
+    height: 15px;
+    background: rgba(255, 255, 255, 0.884);
+    border-radius: 50%;
+}
+
+main .last-sec #pricing button{
+    background-color:  rgb(217, 187, 145);
+    color: black;
+    padding: 10px 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-top: 10px;
+}
