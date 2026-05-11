@@ -126,6 +126,7 @@ main .last-sec{
     align-items: center;
     gap: 40px;
     padding: 50px 50px 0 80px;
+    color: rgb(245, 213, 169);
 }
 
 main #second-text{
